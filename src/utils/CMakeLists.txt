@@ -1,0 +1,10 @@
+include_directories(common)
+
+add_subdirectory(demoinfo)
+add_subdirectory(glview)
+add_subdirectory(height2normal)
+add_subdirectory(motionmapper)
+add_subdirectory(vice)
+add_subdirectory(vtf2tga)
+add_subdirectory(vtfdiff)
+add_subdirectory(xwad)

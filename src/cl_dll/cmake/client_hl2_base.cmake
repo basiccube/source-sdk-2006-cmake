@@ -1,0 +1,82 @@
+set(CLIENT_HL2_DEFINES
+	HL2_CLIENT_DLL
+	HL2_EPISODIC
+)
+
+set(CLIENT_HL2_INCLUDES
+	hl2_hud
+	${SHARED_DIR}/hl2
+)
+
+set(CLIENT_HL2_SRC
+	${CLIENT_BASE_SRC}
+	
+	# HL2 DLL
+	${SHARED_DIR}/hl2/basehlcombatweapon_shared.cpp
+	hl2_hud/c_antlion_dust.cpp
+	hl2_hud/c_ar2_explosion.cpp
+	hl2_hud/c_barnacle.cpp
+	hl2_hud/c_barney.cpp
+	hl2_hud/c_basehelicopter.cpp
+	hl2_hud/c_basehlcombatweapon.cpp
+	hl2_hud/c_basehlplayer.cpp
+	hl2_hud/c_citadel_effects.cpp
+	hl2_hud/c_corpse.cpp
+	hl2_hud/c_env_alyxtemp.cpp
+	hl2_hud/c_env_headcrabcanister.cpp
+	hl2_hud/c_env_starfield.cpp
+	hl2_hud/c_extinguisher.cpp
+	hl2_hud/c_func_tankmortar.cpp
+	hl2_hud/c_hl2_playerlocaldata.cpp
+	hl2_hud/c_info_teleporter_countdown.cpp
+	hl2_hud/c_npc_combinegunship.cpp
+	hl2_hud/c_npc_manhack.cpp
+	hl2_hud/c_npc_rollermine.cpp
+	hl2_hud/c_plasma_beam_node.cpp
+	hl2_hud/c_prop_combine_ball.cpp
+	hl2_hud/c_rotorwash.cpp
+	hl2_hud/c_script_intro.cpp
+	hl2_hud/c_strider.cpp
+	hl2_hud/c_te_concussiveexplosion.cpp
+	hl2_hud/c_te_flare.cpp
+	hl2_hud/c_thumper_dust.cpp
+	hl2_hud/c_vehicle_airboat.cpp
+	hl2_hud/c_vehicle_cannon.cpp
+	hl2_hud/c_vehicle_crane.cpp
+	hl2_hud/c_vehicle_prisoner_pod.cpp
+	hl2_hud/c_waterbullet.cpp
+	hl2_hud/c_weapon__stubs_hl2.cpp
+	hl2_hud/c_weapon_crossbow.cpp
+	hl2_hud/c_weapon_physcannon.cpp
+	hl2_hud/c_weapon_stunstick.cpp
+	hl2_hud/clientmode_hlnormal.cpp
+	death.cpp
+	${SHARED_DIR}/hl2/env_headcrabcanister_shared.cpp
+	hl2_hud/fx_antlion.cpp
+	hl2_hud/fx_bugbait.cpp
+	hl2_hud/fx_hl2_impacts.cpp
+	hl2_hud/fx_hl2_tracers.cpp
+	hl2_hud/hl2_clientmode.cpp
+	${SHARED_DIR}/hl2/hl2_gamerules.cpp
+	${SHARED_DIR}/hl2/hl2_usermessages.cpp
+	${SHARED_DIR}/hl2/hl_gamemovement.cpp
+	hl2_hud/hl_in_main.cpp
+	hl2_hud/hl_prediction.cpp
+	hl2_hud/hud_ammo.cpp
+	hl2_hud/hud_autoaim.cpp
+	hl2_hud/hud_battery.cpp
+	hl2_hud/hud_blood.cpp
+	hl2_hud/hud_credits.cpp
+	hl2_hud/hud_damageindicator.cpp
+	hl2_hud/hud_flashlight.cpp
+	hl2_hud/hud_hdrdemo.cpp
+	hl2_hud/hud_health.cpp
+	hl2_hud/hud_poisondamageindicator.cpp
+	hl2_hud/hud_quickinfo.cpp
+	hud_squadstatus.cpp
+	hl2_hud/hud_suitpower.cpp
+	hl2_hud/hud_weaponselection.cpp
+	hl2_hud/hud_zoom.cpp
+	hl2_hud/ShieldProxy.cpp
+	hl2_hud/vgui_rootpanel_hl2.cpp
+)
