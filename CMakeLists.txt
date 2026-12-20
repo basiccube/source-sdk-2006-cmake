@@ -17,6 +17,7 @@ project(source C CXX)
 set(ENGINE_BUILD_PATH ${CMAKE_BINARY_DIR}/bld)
 set(ENGINE_BIN_PATH ${ENGINE_BUILD_PATH}/bin)
 
+option(BUILD_SHADERS "Build game shader dlls" OFF)
 option(BUILD_UTILS "Build utilities" OFF)
 
 option(BUILD_GAME_HL2 "Build hl2" OFF)

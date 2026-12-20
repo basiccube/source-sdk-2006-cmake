@@ -83,6 +83,7 @@ add_subdirectory(mathlib)
 
 # Main Engine Libraries
 add_subdirectory(choreoobjects)
+add_subdirectory(materialsystem)
 
 # VGUI
 add_subdirectory(vgui2)
