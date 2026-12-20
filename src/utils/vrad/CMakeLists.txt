@@ -1,5 +1,6 @@
 add_compile_definitions(
 	VRAD
+	XBOX_DISABLED
 	PROTECTED_THINGS_DISABLE
 )
 
@@ -62,7 +63,6 @@ add_library(vrad_dll SHARED ${VRAD_SRC})
 target_link_libraries(vrad_dll
 	bitmap
 	mathlib
-	quantize
 	raytrace
 	vmpi
 	vtf

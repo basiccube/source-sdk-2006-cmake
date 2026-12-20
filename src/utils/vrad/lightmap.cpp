@@ -23,7 +23,9 @@
 #include "tier1/utlbuffer.h"
 #include "bitmap/tgawriter.h"
 #include "vtf/swizzler.h"
+#ifndef XBOX_DISABLED
 #include "quantize.h"
+#endif
 #include "bitmap/imageformat.h"
 
 enum
@@ -3584,6 +3586,7 @@ void SwizzleRect( const byte *pSource, byte *pTarget, int texWidth, int texHeigh
     }
 }
 
+#ifndef XBOX_DISABLED
 //-----------------------------------------------------------------------------
 // Quantize the 32b lightmap pages into a palettized equivalent ready for serialization
 //-----------------------------------------------------------------------------
@@ -3678,7 +3681,7 @@ void PalettizeLightmaps( void )
 	free( pPalette3 );
 	free( pPalette4 );
 }
-
+#endif
 
 //-----------------------------------------------------------------------------
 // Ensure the material names compare correctly by removing path or case disparity.
@@ -4037,6 +4040,7 @@ static bool LightmapLess( const int &surfID1, const int &surfID2 )
 	return area2 < area1;
 }
 
+#ifndef XBOX_DISABLED
 //-----------------------------------------------------------------------------
 // Iterate surfaces generating cooked lightmap pages for palettizing
 // Each page gets its own palette.
@@ -4090,6 +4094,7 @@ void BuildPalettedLightmaps( void )
 	// ensure light data doesn't get serialized
 	pdlightdata->Purge();
 }
+#endif
 
 // a temporary struct that holds a x/y/z/u/v for recursive subdivision luxel rasterization
 struct facevert_t
@@ -4356,6 +4361,7 @@ bool IsConstantColor( dface_t *pFace, lightmapdata_t &data )
 	return true;
 }
 
+#ifndef XBOX_DISABLED
 // Iterate the faces and remove any lightmaps that are constant across their renderable luxels
 void CompressConstantLightmaps( int threshold )
 {
@@ -4394,4 +4400,4 @@ void CompressConstantLightmaps( int threshold )
 		}
 	}
 }
-
+#endif

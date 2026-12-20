@@ -2039,10 +2039,12 @@ void VRAD_ComputeOtherLighting()
 
 	ComputePerLeafAmbientLighting();
 
+#ifndef XBOX_DISABLED
 	if ( g_bXBox && g_nCompressConstantThreshold != 0 )
 	{
 		CompressConstantLightmaps( g_nCompressConstantThreshold );
 	}
+#endif
 
 	// bake the static props high quality vertex lighting into the bsp
 	if ( !do_fast && g_bStaticPropLighting )
@@ -2050,6 +2052,7 @@ void VRAD_ComputeOtherLighting()
 		StaticPropMgr()->ComputeLighting( THREADINDEX_MAIN );
 	}
 
+#ifndef XBOX_DISABLED
 	if ( g_bXBox )
 	{
 		// page and palettize all the surface lightmaps
@@ -2057,6 +2060,7 @@ void VRAD_ComputeOtherLighting()
 		// e.g. lightstyles are destroyed to serialize correctly
 		BuildPalettedLightmaps();
 	}
+#endif
 }
 
 void VRAD_Finish()
@@ -2110,13 +2114,16 @@ int ParseCommandLine( int argc, char **argv, bool *onlydetail )
 	int i;
 	for( i=1 ; i<argc ; i++ )
 	{
+#ifndef XBOX_DISABLED
 		if ( !stricmp( argv[i], "-xbox" ) )
 		{
 			// building for xbox
 			g_bXBox = true;
 			g_bStaticPropLighting = true;
 		}
-		else if ( !stricmp( argv[i], "-StaticPropLighting" ) )
+		else
+#endif
+		if ( !stricmp( argv[i], "-StaticPropLighting" ) )
 		{
 			g_bStaticPropLighting = true;
 		}
