@@ -19,3 +19,13 @@ endif()
 if (BUILD_GAME_EPISODIC)
 include(cmake/client_episodic.cmake)
 endif()
+
+# Half-Life 2: Deathmatch
+if (BUILD_GAME_HL2MP)
+include(cmake/client_hl2mp.cmake)
+endif()
+
+# SDK Sample
+if (BUILD_GAME_SDKSAMPLE)
+include(cmake/client_sdksample.cmake)
+endif()

@@ -22,6 +22,8 @@ option(BUILD_UTILS "Build utilities" OFF)
 
 option(BUILD_GAME_HL2 "Build hl2" OFF)
 option(BUILD_GAME_EPISODIC "Build episodic" OFF)
+option(BUILD_GAME_HL2MP "Build hl2mp" OFF)
+option(BUILD_GAME_SDKSAMPLE "Build sdksample" OFF)
 
 set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ${ENGINE_BIN_PATH})
 set(CMAKE_LIBRARY_OUTPUT_DIRECTORY ${ENGINE_BIN_PATH})
